@@ -1,0 +1,25 @@
+﻿name: Historia de Usuario (HU)
+description: Nueva historia de usuario para la tienda de belleza
+title: "[HU-XXX]: "
+labels: ["user-story", "backlog"]
+body:
+  - type: textarea
+    id: narrativa
+    attributes:
+      label: Narrativa
+      value: |
+        **Como** [Rol],
+        **quiero** [Funcionalidad],
+        **para** [Beneficio].
+    validations:
+      required: true
+  - type: textarea
+    id: gherkin
+    attributes:
+      label: Criterios de Aceptación (Gherkin)
+      value: |
+        Dado que...
+        Cuando...
+        Entonces...
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+﻿name: Reporte de Error (Bug)
+description: Reportar un fallo en el catálogo, clientes o punto de venta
+title: "[BUG]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducir el error
+    validations:
+      required: true

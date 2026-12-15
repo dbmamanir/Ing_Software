@@ -1,0 +1,14 @@
+﻿name: Tarea Técnica (Task)
+description: Sub-tarea técnica asociada a un Sprint
+title: "[TASK]: "
+labels: ["task"]
+body:
+  - type: input
+    id: hu
+    attributes:
+      label: Historia de Usuario Asociada
+      placeholder: "Ej. HU-001"
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Descripción técnica

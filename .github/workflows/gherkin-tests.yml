@@ -1,0 +1,16 @@
+﻿name: BDD - Gherkin Verification
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+jobs:
+  gherkin-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar sintaxis de archivos .feature
+        run: |
+          echo "Verificando archivos Gherkin..."
+          ls -la tests/features/*.feature
+          grep -E "Característica:|Escenario:|Dado|Cuando|Entonces" tests/features/*.feature
